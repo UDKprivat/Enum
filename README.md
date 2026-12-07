@@ -240,4 +240,4 @@ Erzeugt mit einer eigenen Methode eine 32-Bit Zahl aus der Bezeichnung des EnumT
 
 [^auto]: z.Z. wird nur der *AUTO*-Typ unterstützt, das heißt, es wird nur der nicht genormte *ESID*-Type erzeugt und genutzt.
 
-
+07.12.2026 UDK eine Bewegung
